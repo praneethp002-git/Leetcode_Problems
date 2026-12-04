@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2390-removing-stars-from-a-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/3941-password-strength) |
 ## Stack
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0844-backspace-string-compare) |
 | [2396-strictly-palindromic-number](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |
