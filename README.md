@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2270-number-of-ways-to-split-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -354,4 +355,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/2270-number-of-ways-to-split-array) |
 <!---LeetCode Topics End-->
