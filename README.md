@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0414-third-maximum-number](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0912-sort-an-array) |
@@ -213,10 +214,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0567-permutation-in-string](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0633-sum-of-square-numbers) |
@@ -342,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/praneethp002-git/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
